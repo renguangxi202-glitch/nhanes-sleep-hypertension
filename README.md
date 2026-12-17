@@ -8,6 +8,7 @@
 ![Data](https://img.shields.io/badge/data-NHANES%202017--2018-1b3a5c)
 ![Design](https://img.shields.io/badge/design-survey--weighted%20cross--sectional-2a9d8f)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![Reproduce analysis](https://github.com/renguangxi202-glitch/nhanes-sleep-hypertension/actions/workflows/reproduce.yml/badge.svg)](https://github.com/renguangxi202-glitch/nhanes-sleep-hypertension/actions/workflows/reproduce.yml)
 
 ---
 
