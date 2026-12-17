@@ -1,0 +1,3 @@
+"subgroup_var","terms","chi2","df","p_interaction"
+"Sex","sleep_catShort (<7 h):sexFemale; sleep_catLong (9+ h):sexFemale",8.06784396198952,2,0.017704755892641
+"Age group","sleep_catShort (<7 h):age_cat45-64; sleep_catLong (9+ h):age_cat45-64; sleep_catShort (<7 h):age_cat65+; sleep_catLong (9+ h):age_cat65+",15.6355045730494,4,0.00354936951817553
